@@ -1,2 +1,4 @@
-one\ntwo\nthree
+one
+two
+three
 fine
